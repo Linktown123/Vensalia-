@@ -1,24 +1,19 @@
 # Vensalia — Outpost Zero
 
-A small browser-based 3D third-person action game built as a single-page experience with Three.js. Operators are modeled from articulated 3D geometry, with a custom-built training outpost, enemy waves, a health/ammo HUD, pointer-lock aiming, and keyboard movement.
+A browser-based third-person 3D shooter built with Three.js. It features custom-built human-like 3D operators, a training outpost, enemy waves, and desktop and touchscreen controls.
 
 ## Run it
 
-Open `index.html` from a local web server (ES modules are commonly blocked when opening files directly). For example:
+Serve the repository directory locally (ES modules are commonly blocked when opening files directly):
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000` in a modern desktop browser. Three.js is loaded from jsDelivr, so an internet connection is needed.
+Open `http://localhost:8000` in a modern browser. Three.js is loaded from jsDelivr, so an internet connection is required.
 
 ## Controls
 
-- **WASD** — move
-- **Mouse** — aim
-- **Left click** — fire
-- **R** — reload
-- **Shift** — sprint
-- **Esc** — pause
+**Desktop:** WASD to move, mouse to aim, left-click to fire, R to reload, Shift to sprint, and Esc to pause.
 
-The game is a fictional single-player training simulation. No external character assets are required; all characters and scenery are generated in the scene.
+**Touchscreen:** Use the left virtual joystick to move, drag on the right side of the screen to aim, and tap/hold FIRE to shoot. RUN toggles sprint while held; RELOAD reloads your weapon.
